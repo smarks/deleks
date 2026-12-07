@@ -25,12 +25,16 @@ counts; this file records what was entered and why, so the next version starts f
 |-------|-------|
 | Support URL | https://github.com/smarks/deleks/issues |
 | Marketing URL | https://github.com/smarks/deleks |
-| Privacy policy URL | https://origamisoftware.com/privacy/#deleks |
+| Privacy policy URL | https://github.com/smarks/deleks/blob/main/PRIVACY.md |
 
 ## App privacy
 
 Data Not Collected. The app has no network code, no analytics and no third-party SDKs; it
 stores only its own settings on the device (see the privacy policy above).
+
+From 2026-12-07 the policy is https://origamisoftware.com/privacy/#deleks, the one policy
+for all of Spencer's apps, and `PRIVACY.md` points there. Version 1.0 was entered with the
+`PRIVACY.md` address above; give the next version the new one.
 
 ## Version 1.0 text
 
